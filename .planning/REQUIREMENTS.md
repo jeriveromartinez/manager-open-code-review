@@ -78,26 +78,26 @@ Qué fase cubre cada requisito. Se actualiza durante la creación del roadmap.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| COV-01 | TBD | Pending |
-| COV-02 | TBD | Pending |
-| COV-03 | TBD | Pending |
-| COV-04 | TBD | Pending |
-| REC-01 | TBD | Pending |
-| REC-02 | TBD | Pending |
-| REC-03 | TBD | Pending |
-| REC-04 | TBD | Pending |
-| QUE-01 | TBD | Pending |
-| QUE-02 | TBD | Pending |
-| QUE-03 | TBD | Pending |
-| QUE-04 | TBD | Pending |
-| OPS-01 | TBD | Pending |
-| OPS-02 | TBD | Pending |
+| COV-01 | Phase 1 | Pending |
+| COV-02 | Phase 1 | Pending |
+| COV-03 | Phase 2 | Pending |
+| COV-04 | Phase 1 | Pending |
+| REC-01 | Phase 2 | Pending |
+| REC-02 | Phase 2 | Pending |
+| REC-03 | Phase 3 | Pending |
+| REC-04 | Phase 2 | Pending |
+| QUE-01 | Phase 3 | Pending |
+| QUE-02 | Phase 3 | Pending |
+| QUE-03 | Phase 4 | Pending |
+| QUE-04 | Phase 3 | Pending |
+| OPS-01 | Phase 5 | Pending |
+| OPS-02 | Phase 4 | Pending |
 
 **Coverage:**
 - v1 requirements: 14 total
-- Mapped to phases: 0
-- Unmapped: 14 ⚠️ (se completa con el roadmap)
+- Mapped to phases: 14
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-12-03*
-*Last updated: 2026-12-03 after initial definition*
+*Last updated: 2026-12-03 after roadmap creation*
